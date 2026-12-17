@@ -4,15 +4,15 @@ An image-captioning library I built from scratch in PyTorch. Give it an image an
 
 <div align="center">
 
-[![Quick Start](https://img.shields.io/badge/Quick_Start-4facfe?style=for-the-badge)](#-quick-start)
+[![Quick Start](https://img.shields.io/badge/Quick_Start-4facfe?style=for-the-badge)](#quick-start)
 [![Models](https://img.shields.io/badge/Models-blue?style=for-the-badge)](https://github.com/Akhan521/Snaption/releases/tag/v0.1.0)
-[![Demo](https://img.shields.io/badge/Demo-667eea?style=for-the-badge)](#-demo)
-[![Docs](https://img.shields.io/badge/Docs-9B59B6?style=for-the-badge)](#-documentation)
+[![Demo](https://img.shields.io/badge/Demo-667eea?style=for-the-badge)](#demo)
+[![Docs](https://img.shields.io/badge/Docs-9B59B6?style=for-the-badge)](#documentation)
 
 [![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.8+-ee4c2c.svg)](https://pytorch.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Install](https://img.shields.io/badge/Install-Source_Only-orange.svg)](https://github.com/Akhan521/Snaption#-quick-start)
+[![Install](https://img.shields.io/badge/Install-Source_Only-orange.svg)](https://github.com/Akhan521/Snaption#quick-start)
 
 </div>
 
@@ -36,7 +36,7 @@ Snaption isn't on PyPI. You install it from source, which keeps the code easy to
 
 ---
 
-## ✨ Demo
+## Demo
 
 <div align="center">
 
@@ -58,7 +58,7 @@ https://github.com/user-attachments/assets/19dad98f-fbfb-474b-b75a-38446732a9ae
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Option A: Use Pre-Trained Models (Recommended)
 
@@ -113,7 +113,7 @@ python -m training.train
 
 ---
 
-## 🏗️ Architecture & Design
+## Architecture & Design
 
 Snaption uses an **encoder-decoder architecture** specifically designed for image captioning:
 
@@ -167,7 +167,7 @@ Generated Caption: "a dog is running through the grass"
 
 ---
 
-## 📊 Results & Performance
+## Results & Performance
 
 ### Training Progress:
 
@@ -202,7 +202,7 @@ The model was trained on **Flickr8k** (8,091 images, 40,455 captions):
 
 ---
 
-## 💡 My Learning Journey
+## My Learning Journey
 
 ### Motivation:
 
@@ -242,7 +242,7 @@ I wanted to explore multi-modal ML for the first time, and I decided that diving
 
 ---
 
-## 🚧 Challenges & Solutions
+## Challenges & Solutions
 
 ### Challenge 1: Finding the Right Hyperparameters
 
@@ -337,7 +337,7 @@ Clean package structure with:
 
 ---
 
-## 🛠️ Technical Stack
+## Technical Stack
 
 **Core Framework:**
 - **PyTorch 2.8+** - Deep learning framework
@@ -371,14 +371,14 @@ Clean package structure with:
 
 ---
 
-## 📖 Documentation
+## Documentation
 
-- **[Quick Start Guide](#-quick-start)** - Get running in 5 minutes
+- **[Quick Start Guide](#quick-start)** - Get running in 5 minutes
 - **[Dataset Setup](DATASET_SETUP.md)** - Download Flickr8k dataset
 - **[Training Guide](training/README.md)** - Train your own models
 
 ---
-## 💭 Installation & Distribution Philosophy
+## Installation & Distribution Philosophy
 
 ### Not on PyPI?
 
@@ -400,7 +400,7 @@ Snaption is structured as a **production-ready Python package** but intentionall
 
 ---
 
-## 🤝🏼 Contributing
+## Contributing
 
 I welcome contributions! From fixing bugs, adding features, or improving documentation, here's how you can help:
 
@@ -434,7 +434,7 @@ python -m tests/snaption_tests.py
 
 ---
 
-## 📚 References & Acknowledgments
+## References & Acknowledgments
 
 ### Papers & Research:
 
@@ -460,7 +460,7 @@ python -m tests/snaption_tests.py
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
 
@@ -474,7 +474,7 @@ Just include the original license and copyright notice!
 
 ---
 
-## 📬 Contact & Connect
+## Contact & Connect
 
 <div align="center">
 
@@ -490,6 +490,6 @@ Just include the original license and copyright notice!
 
 **If you found this project helpful, please consider starring my repository!**
 
-[![Back to Top](https://img.shields.io/badge/⬆_Back_to_Top-667eea?style=for-the-badge)](#snaption--ai-powered-image-captioning)
+[![Back to Top](https://img.shields.io/badge/Back_to_Top-667eea?style=for-the-badge)](#snaption)
 
 </div>
