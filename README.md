@@ -50,9 +50,9 @@ https://github.com/user-attachments/assets/19dad98f-fbfb-474b-b75a-38446732a9ae
 
 | Image | Generated Caption |
 |-------|-------------------|
-| 🐕 Dog in park | "a dog is running through the grass" |
-| 🏖️ Beach scene | "a man is standing on the beach near the ocean" |
-| 👶 Child playing | "a young child is playing with a toy" |
+| Dog in park | "a dog is running through the grass" |
+| Beach scene | "a man is standing on the beach near the ocean" |
+| Child playing | "a young child is playing with a toy" |
 
 **Note**: Captions are generated in real-time from the model's learned understanding of images and language!
 
@@ -109,7 +109,7 @@ pip install -e .
 python -m training.train
 ```
 
-**📖 Detailed guides**: [Training Guide](training/README.md) || [Dataset Setup](DATASET_SETUP.md)
+**Detailed guides**: [Training Guide](training/README.md) || [Dataset Setup](DATASET_SETUP.md)
 
 ---
 
