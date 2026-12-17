@@ -1,14 +1,13 @@
-# Snaption 📸: AI-Powered Image Captioning 
+# Snaption
+
+An image-captioning library I built from scratch in PyTorch. Give it an image and it writes a short caption describing it.
 
 <div align="center">
 
-### AI-Powered Image Captioning with PyTorch, Deep Learning, & Multi-Modal ML
-**Transform your images into natural language descriptions using deep learning!**
-
-[![Quick Start](https://img.shields.io/badge/🚀_Quick_Start-4facfe?style=for-the-badge)](#-quick-start)
-[![Models](https://img.shields.io/badge/📦_Models-blue?style=for-the-badge)](https://github.com/Akhan521/Snaption/releases/tag/v0.1.0)
-[![Demo](https://img.shields.io/badge/🎯_Demo-667eea?style=for-the-badge)](#-demo)
-[![Docs](https://img.shields.io/badge/📖_Docs-9B59B6?style=for-the-badge)](#-documentation)
+[![Quick Start](https://img.shields.io/badge/Quick_Start-4facfe?style=for-the-badge)](#-quick-start)
+[![Models](https://img.shields.io/badge/Models-blue?style=for-the-badge)](https://github.com/Akhan521/Snaption/releases/tag/v0.1.0)
+[![Demo](https://img.shields.io/badge/Demo-667eea?style=for-the-badge)](#-demo)
+[![Docs](https://img.shields.io/badge/Docs-9B59B6?style=for-the-badge)](#-documentation)
 
 [![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.8+-ee4c2c.svg)](https://pytorch.org/)
@@ -20,17 +19,15 @@
 
 ---
 
-## 🎬 What is Snaption?
+## What is Snaption?
 
-Snaption is an end-to-end **image captioning system** that automatically generates natural language descriptions for images. Built entirely from scratch using PyTorch, it represents my journey into multi-modal deep learning, combining computer vision and natural language processing in a single, cohesive system.
+Snaption was my first multi-modal project: it pairs an EfficientNet image encoder with a Transformer decoder I wrote myself, trained on 8,000 images.
 
-**Key Highlights:**
-- **Transformer-based architecture** with EfficientNet encoder and custom decoder
-- **Production-ready Python package** with clean API and comprehensive documentation  
-- **Pre-trained models** available for immediate use
-- **Extensible training pipeline** with advanced data augmentation
-- **Professional MLOps practices** including checkpointing, monitoring, and reproducibility
-> **📦 Installation Note**: Snaption is intentionally distributed as a source installation project rather than a PyPI package. This design choice prioritizes code transparency, easy modification, and focuses on demonstrating ML engineering skills over package distribution. My project structure follows production-ready packaging standards and could be published to PyPI, if extended for broader use.
+- Installs as a Python package (`pip install -e .`) with a small API for captioning
+- Pre-trained models in the Releases tab, so you can caption images without training anything
+- A training pipeline with data augmentation, checkpointing and reproducible runs
+
+Snaption isn't on PyPI. You install it from source, which keeps the code easy to read and change.
 
 **Potential Real-World Applications:**
 - Accessibility tools for visually impaired users
@@ -334,7 +331,7 @@ Clean package structure with:
 - `setup.py` for pip installation
 - Comprehensive documentation (README, dataset guide, training guide)
 
-**Result**: Users can `pip install snaption` and start captioning in ~5 lines of code. Training code is available but separate for advanced users.
+**Result**: Users can install it with `pip install -e .` and start captioning in ~5 lines of code. Training code is available but separate for advanced users.
 
 **Key Learning**: **Good software engineering makes ML content accessible**. It's just as much about usability as it is about model performance.
 
