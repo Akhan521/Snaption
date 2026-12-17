@@ -54,7 +54,7 @@ https://github.com/user-attachments/assets/19dad98f-fbfb-474b-b75a-38446732a9ae
 | Beach scene | "a man is standing on the beach near the ocean" |
 | Child playing | "a young child is playing with a toy" |
 
-**Note**: Captions are generated in real-time from the model's learned understanding of images and language!
+**Note**: These are real outputs from the trained model.
 
 ---
 
@@ -202,11 +202,11 @@ The model was trained on **Flickr8k** (8,091 images, 40,455 captions):
 
 ---
 
-## My Learning Journey
+## Why I Built It and What I Learned
 
 ### Motivation:
 
-I wanted to explore multi-modal ML for the first time, and I decided that diving into the intersection of computer vision and natural language processing would be the perfect challenge, as these are both fields I’m passionate about. This led me to image captioning. Image captioning is technically complex, has real-world applications, and forces you to understand both modalities deeply.
+I wanted to try multi-modal ML for the first time, and image captioning was a good fit. It combines computer vision and language, two areas I really like, and you have to understand both to get it working.
 
 ### What I Learned:
 
@@ -259,7 +259,7 @@ My OneCycleLR scheduler setup with warm-up was the game-changer. Starting with a
 
 **Result**: Stable training with steady loss decrease from +10 → ~2.15 over 500 epochs.
 
-**Key Learning**: Hyperparameter tuning isn't random guessing, it's a systematic debugging process. Start simple, isolate variables, and use diagnostic tools.
+**Key Learning**: Treat hyperparameter tuning like debugging: start simple, change one thing at a time, and use diagnostic tools.
 
 ---
 
@@ -284,7 +284,7 @@ A combination approach worked best for me:
 
 **Result**: Generated captions became more generalizable and diverse.
 
-**Key Learning**: With small datasets, **preventing overfitting is as important as model architecture**. Regularization isn't optional, I would argue that it's essential.
+**Key Learning**: With small datasets, **preventing overfitting matters as much as the model architecture**, so regularization is a must.
 
 ---
 
@@ -308,11 +308,11 @@ My final augmentation pipeline with reasonable probabilities:
 
 **Result**: My model learned to handle variations without learning incorrect associations.
 
-**Key Learning**: Data augmentation requires **domain knowledge and visual intuition**. It's not just applying every transformation available. Less can be more if chosen thoughtfully.
+**Key Learning**: Good data augmentation takes **domain knowledge and visual intuition**. A few carefully chosen transformations helped more than using every one available.
 
 ---
 
-### Challenge 4: Building a Production-Ready Package
+### Challenge 4: Building an Installable Package
 
 **The Problem:**  
 My initial code was a Colab notebook which was great for prototyping, but not reusable or shareable. I wanted to create something others could actually install and use, but I'd never built a Python package before.
@@ -329,11 +329,11 @@ Clean package structure with:
 - `snaption/` core package (model, inference, utils)
 - `training/` optional training utilities (not required for inference)
 - `setup.py` for pip installation
-- Comprehensive documentation (README, dataset guide, training guide)
+- Documentation (README, dataset guide, training guide)
 
 **Result**: Users can install it with `pip install -e .` and start captioning in ~5 lines of code. Training code is available but separate for advanced users.
 
-**Key Learning**: **Good software engineering makes ML content accessible**. It's just as much about usability as it is about model performance.
+**Key Learning**: A model is only useful if people can install and run it, so the packaging deserves as much care as the model.
 
 ---
 
@@ -382,21 +382,7 @@ Clean package structure with:
 
 ### Not on PyPI?
 
-Snaption is structured as a **production-ready Python package** but intentionally maintained as a source installation project. This design choice reflects:
-
-**Strategic Benefits:**
-- **Code Transparency**: Users can easily explore and understand my full implementation
-- **Modification Freedom**: Researchers and learners can adapt my code for their needs
-- **Focus on Learning**: Emphasizes code quality and architecture over distribution metrics
-- **No Maintenance Burden**: Allows me to focus on new projects without ongoing package support obligations
-
-**Package Maturity:**
-- Proper `setup.py` configuration following Python packaging standards
-- Clean modular structure separating core package from training utilities
-- Comprehensive documentation and type hints
-- Ready for PyPI publication if extended for production use
-
-**Installation remains simple** - it takes just 3 commands to get started. This demonstrates my packaging skills while keeping my project scope appropriate for a portfolio piece.
+Snaption is set up like a standard Python package: a `setup.py`, the core package kept separate from the training code, type hints and documentation. So it could go on PyPI. I kept it as a source install instead, because that makes the code easy to read and change, and I don't have to maintain a published package. Installing still takes just three commands.
 
 ---
 
